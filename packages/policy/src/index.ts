@@ -25,7 +25,8 @@ export function evaluateStepPolicy(step: PlannedStep): PolicyDecision {
   if (
     step.tool === "fs.edit_file" ||
     step.tool === "http.request" ||
-    step.tool === "git.diff"
+    step.tool === "git.diff" ||
+    step.tool === "git.create_branch"
   ) {
     return {
       allowed: true,
@@ -35,12 +36,17 @@ export function evaluateStepPolicy(step: PlannedStep): PolicyDecision {
     };
   }
 
-  if (step.tool === "shell.exec") {
+  if (
+    step.tool === "shell.exec" ||
+    step.tool === "git.commit_all" ||
+    step.tool === "git.push_branch" ||
+    step.tool === "github.open_pr"
+  ) {
     return {
       allowed: true,
       requiresApproval: true,
       risk: "high",
-      reason: "Shell execution requires explicit approval",
+      reason: "This action requires explicit approval",
     };
   }
 
