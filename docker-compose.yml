@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: ctl-agent-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ctl_agent
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ctl_agent_pgdata:/var/lib/postgresql/data
+
+volumes:
+  ctl_agent_pgdata:

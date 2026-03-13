@@ -1,0 +1,20 @@
+{
+  "name": "@ctl/executor",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "dev": "tsc -w -p tsconfig.json",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "echo lint"
+  },
+  "dependencies": {
+    "@ctl/plugin-filesystem": "workspace:*",
+    "@ctl/plugin-github": "workspace:*",
+    "@ctl/plugin-shell": "workspace:*",
+    "@ctl/plugin-sdk": "workspace:*"
+  }
+}

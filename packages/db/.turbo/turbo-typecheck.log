@@ -1,0 +1,4 @@
+
+> @ctl/db@0.1.0 typecheck C:\Users\KRIS\ctl-agent\packages\db
+> tsc -p tsconfig.json --noEmit
+

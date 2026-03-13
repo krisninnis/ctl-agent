@@ -1,0 +1,4 @@
+
+> @ctl/worker@0.1.0 typecheck C:\Users\KRIS\ctl-agent\apps\worker
+> tsc -p tsconfig.json --noEmit
+

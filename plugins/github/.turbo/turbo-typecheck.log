@@ -1,0 +1,4 @@
+
+> @ctl/plugin-github@0.1.0 typecheck C:\Users\KRIS\ctl-agent\plugins\github
+> tsc -p tsconfig.json --noEmit
+

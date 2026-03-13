@@ -1,0 +1,1447 @@
+{
+  "jobs": [
+    {
+      "id": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "git status",
+      "context": {},
+      "approvalPolicy": "interactive",
+      "status": "failed",
+      "createdAt": "2026-03-13T13:53:02.132Z",
+      "updatedAt": "2026-03-13T13:53:02.697Z"
+    },
+    {
+      "id": "cfade79d-fb1a-4cef-ade1-30e54afa86a9",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "run lint",
+      "context": {},
+      "approvalPolicy": "interactive",
+      "status": "awaiting_approval",
+      "createdAt": "2026-03-13T13:49:39.270Z",
+      "updatedAt": "2026-03-13T13:49:41.262Z"
+    },
+    {
+      "id": "604fce32-e3ae-4520-a53d-a49519dab5b9",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "git diff",
+      "context": {},
+      "approvalPolicy": "interactive",
+      "status": "awaiting_approval",
+      "createdAt": "2026-03-13T13:49:29.939Z",
+      "updatedAt": "2026-03-13T13:49:31.182Z"
+    },
+    {
+      "id": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "git status",
+      "context": {},
+      "approvalPolicy": "interactive",
+      "status": "failed",
+      "createdAt": "2026-03-13T13:49:06.184Z",
+      "updatedAt": "2026-03-13T13:49:06.991Z"
+    },
+    {
+      "id": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": {
+        "approvalGranted": true,
+        "approvalGrantedAt": "2026-03-13T13:41:59.558Z",
+        "approvalReason": null
+      },
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T13:40:10.986Z",
+      "updatedAt": "2026-03-13T13:42:00.270Z"
+    },
+    {
+      "id": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "awaiting_approval",
+      "createdAt": "2026-03-13T13:33:07.884Z",
+      "updatedAt": "2026-03-13T13:35:21.033Z"
+    },
+    {
+      "id": "f79d2001-9136-46f9-a5bc-5aaeed9cef0e",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "awaiting_approval",
+      "createdAt": "2026-03-13T13:31:18.676Z",
+      "updatedAt": "2026-03-13T13:31:18.968Z"
+    },
+    {
+      "id": "0c81347d-78e6-400a-9433-d94b790428e0",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "awaiting_approval",
+      "createdAt": "2026-03-13T13:29:47.128Z",
+      "updatedAt": "2026-03-13T13:29:48.392Z"
+    },
+    {
+      "id": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T13:15:46.325Z",
+      "updatedAt": "2026-03-13T13:15:46.782Z"
+    },
+    {
+      "id": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T13:09:49.519Z",
+      "updatedAt": "2026-03-13T13:09:51.734Z"
+    },
+    {
+      "id": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T12:51:41.280Z",
+      "updatedAt": "2026-03-13T12:51:41.895Z"
+    },
+    {
+      "id": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T12:47:01.486Z",
+      "updatedAt": "2026-03-13T12:47:03.567Z"
+    },
+    {
+      "id": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T12:45:46.833Z",
+      "updatedAt": "2026-03-13T12:45:48.623Z"
+    },
+    {
+      "id": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T12:37:12.784Z",
+      "updatedAt": "2026-03-13T12:37:14.497Z"
+    },
+    {
+      "id": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "workspaceId": "local-dev",
+      "actorType": "user",
+      "actorId": "kris",
+      "mode": "plan_then_execute",
+      "command": "edit README",
+      "context": null,
+      "approvalPolicy": "interactive",
+      "status": "completed",
+      "createdAt": "2026-03-13T12:32:54.250Z",
+      "updatedAt": "2026-03-13T12:32:55.766Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "cc8aa5a3-204d-4a92-9185-34e9e162315f",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T12:32:54.254Z"
+    },
+    {
+      "id": "ab7ea419-83e4-4cb8-979e-2fb823ce7fac",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T12:32:55.414Z"
+    },
+    {
+      "id": "9d091105-6a30-49e3-92e6-82891c8caa43",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T12:32:55.421Z"
+    },
+    {
+      "id": "819e435a-a931-4cd0-8721-972f9efadac0",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T12:32:55.430Z"
+    },
+    {
+      "id": "04d29610-084d-4be7-91fd-ef9baa90e61b",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T12:32:55.435Z"
+    },
+    {
+      "id": "38b08b84-eb23-4df0-8db5-65f8b7abb791",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "bytesWritten": 40,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T12:32:55.761Z"
+    },
+    {
+      "id": "2b07ad6b-77bd-4b6f-a463-8390a6cf2411",
+      "jobId": "7d694f96-8fd8-44ce-84f0-4a62d69c2a5a",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T12:32:55.773Z"
+    },
+    {
+      "id": "fe466d2f-54d0-40dc-bdc9-ef640a0572f5",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T12:37:12.790Z"
+    },
+    {
+      "id": "c052e4ad-73dc-4096-b69a-008f5811b5ed",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T12:37:14.169Z"
+    },
+    {
+      "id": "bb1e9c0f-58aa-46c0-8270-e42a12f7670c",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T12:37:14.174Z"
+    },
+    {
+      "id": "670b49ac-0cd7-48f7-a27c-8321e3fcfea5",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T12:37:14.181Z"
+    },
+    {
+      "id": "a82bde6a-1bac-4755-9275-ed4c92c9ce1f",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T12:37:14.186Z"
+    },
+    {
+      "id": "522d2ffe-744b-4fd3-b4f2-6f45da3695f1",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "bytesWritten": 80,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T12:37:14.495Z"
+    },
+    {
+      "id": "49343698-3280-47e4-b8e6-b025c666602d",
+      "jobId": "161e3e74-844b-4b51-bd0c-8313f881b017",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T12:37:14.500Z"
+    },
+    {
+      "id": "e4694631-8cd4-430f-8bd9-113dd2069ca1",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T12:45:46.836Z"
+    },
+    {
+      "id": "fc17840a-9574-4df4-8b01-508ba2fbfd47",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T12:45:48.289Z"
+    },
+    {
+      "id": "8e2194d1-ae37-4040-bd85-be75ab1a8b79",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T12:45:48.293Z"
+    },
+    {
+      "id": "e80e2f59-b867-462c-9d4e-01d4222edd66",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T12:45:48.299Z"
+    },
+    {
+      "id": "a3d64a3a-3fc6-487c-92ad-89c0ccef6554",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T12:45:48.303Z"
+    },
+    {
+      "id": "32ab24af-3c3b-4386-8b50-d4523e1b8c1b",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "bytesWritten": 120,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T12:45:48.615Z"
+    },
+    {
+      "id": "d01ced33-8357-4ba7-9a1c-6b311bbc216d",
+      "jobId": "de1ab59b-6fe8-4c3d-b419-f505e074abdc",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T12:45:48.631Z"
+    },
+    {
+      "id": "fde909fe-3bf9-41c4-8be9-9254eedb4c1b",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T12:47:01.486Z"
+    },
+    {
+      "id": "5c03c4b6-30a0-4f9f-bdeb-ef2a830a434a",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T12:47:03.228Z"
+    },
+    {
+      "id": "27e2d05e-9c86-4f4f-b08f-a4d40c2552dd",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T12:47:03.237Z"
+    },
+    {
+      "id": "90d71f63-f7bc-4a2b-9d5c-460eb8ea2437",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T12:47:03.249Z"
+    },
+    {
+      "id": "5d34c4b1-8918-447e-a541-05b53bcd9921",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T12:47:03.253Z"
+    },
+    {
+      "id": "760cfe6a-1b6d-4375-a252-aac3b7a4ccba",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "bytesWritten": 160,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T12:47:03.564Z"
+    },
+    {
+      "id": "3f3d06ff-7c5b-43ff-aff9-a6aa989faf15",
+      "jobId": "61f0c42d-e298-4efd-b0e1-aaf6bc5acfb5",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T12:47:03.570Z"
+    },
+    {
+      "id": "63f38ab9-d130-46bb-b18e-fdbf625711e0",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T12:51:41.281Z"
+    },
+    {
+      "id": "2a04b91b-dfd4-4fb8-8cdc-4101335aceec",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T12:51:41.541Z"
+    },
+    {
+      "id": "f97f3965-2600-4f67-9e5f-0b696f1290e0",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T12:51:41.545Z"
+    },
+    {
+      "id": "8e62d334-18de-457c-bf3c-8c2d5be186f8",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T12:51:41.551Z"
+    },
+    {
+      "id": "52a8d8fb-c561-4ab8-84e0-39d18465bb10",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T12:51:41.557Z"
+    },
+    {
+      "id": "853ded74-ac55-4d9a-ba8d-e3e904e7b285",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "absolutePath": "C:\\Users\\KRIS\\ctl-agent\\README.md",
+          "bytesWritten": 393,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T12:51:41.892Z"
+    },
+    {
+      "id": "968b631f-7b68-4dc2-a2bc-497744087eb5",
+      "jobId": "4be1acd3-e2f0-4757-9040-d9bd717d34ec",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T12:51:41.898Z"
+    },
+    {
+      "id": "9c1d35f1-4863-4caa-aae7-ed1a6d4e7070",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:09:49.519Z"
+    },
+    {
+      "id": "82f87c82-5892-4215-b3e7-a4850ad32349",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:09:51.377Z"
+    },
+    {
+      "id": "f3f6a4e8-4114-42f4-a2d1-c572134b7b96",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:09:51.387Z"
+    },
+    {
+      "id": "68eddeae-a81d-4769-a275-9dd3fc3d012a",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T13:09:51.399Z"
+    },
+    {
+      "id": "3bf82b98-cebf-4b3b-84bc-a16eefd303cd",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T13:09:51.404Z"
+    },
+    {
+      "id": "4a291f3d-0816-4aca-b3ee-de26f272c4ac",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "absolutePath": "C:\\Users\\KRIS\\ctl-agent\\README.md",
+          "bytesWritten": 433,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T13:09:51.730Z"
+    },
+    {
+      "id": "1138b7b9-28c3-4e1f-a883-3518eaafe38b",
+      "jobId": "0cd8deda-a54e-4425-9195-af4d8d94a7bf",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T13:09:51.741Z"
+    },
+    {
+      "id": "95228c84-d5dd-4027-bd98-2507ad3e2f0d",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:15:46.325Z"
+    },
+    {
+      "id": "4aba5627-cead-4cde-9f6a-6476ae635bcb",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:15:46.428Z"
+    },
+    {
+      "id": "02141a39-5027-49b1-a2ce-e6ac7e146fbd",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:15:46.432Z"
+    },
+    {
+      "id": "9c0b9a9b-45b0-41a5-9190-518682b08df2",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T13:15:46.445Z"
+    },
+    {
+      "id": "404f1033-3ed9-4557-b283-50a93f7d13ed",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T13:15:46.449Z"
+    },
+    {
+      "id": "cf8e3480-b2d4-4678-b541-e24183fdd71b",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "absolutePath": "C:\\Users\\KRIS\\ctl-agent\\README.md",
+          "bytesWritten": 473,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T13:15:46.779Z"
+    },
+    {
+      "id": "d1860ae4-9ddd-4391-8549-872ddb558698",
+      "jobId": "8ff1357d-fe53-4503-9ebb-bd69646a719f",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T13:15:46.784Z"
+    },
+    {
+      "id": "0ee753bb-1f82-47a7-9c22-0819063d2292",
+      "jobId": "0c81347d-78e6-400a-9433-d94b790428e0",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:29:47.128Z"
+    },
+    {
+      "id": "4758a437-e7b2-42c2-baa1-73f2886f7382",
+      "jobId": "0c81347d-78e6-400a-9433-d94b790428e0",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:29:48.380Z"
+    },
+    {
+      "id": "84612b62-1a61-4f58-96fc-484405b71739",
+      "jobId": "0c81347d-78e6-400a-9433-d94b790428e0",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:29:48.386Z"
+    },
+    {
+      "id": "ecfdebdd-a5de-408d-a144-748fa1921b96",
+      "jobId": "0c81347d-78e6-400a-9433-d94b790428e0",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "risk": "medium",
+        "reason": "File edits require approval"
+      },
+      "createdAt": "2026-03-13T13:29:48.397Z"
+    },
+    {
+      "id": "2b81a48e-271c-40b0-a599-82f1b18a951e",
+      "jobId": "f79d2001-9136-46f9-a5bc-5aaeed9cef0e",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:31:18.676Z"
+    },
+    {
+      "id": "a0bc278e-3a09-447b-a0a6-77240c4cab04",
+      "jobId": "f79d2001-9136-46f9-a5bc-5aaeed9cef0e",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:31:18.961Z"
+    },
+    {
+      "id": "13b9ca59-4b81-41ae-aeca-f225e65e43c1",
+      "jobId": "f79d2001-9136-46f9-a5bc-5aaeed9cef0e",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:31:18.964Z"
+    },
+    {
+      "id": "74d478a1-2675-43e2-b2c9-487047158a26",
+      "jobId": "f79d2001-9136-46f9-a5bc-5aaeed9cef0e",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "risk": "medium",
+        "reason": "File edits require approval"
+      },
+      "createdAt": "2026-03-13T13:31:18.973Z"
+    },
+    {
+      "id": "2501154b-e4e1-440a-830d-bc62aaa84932",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:33:07.884Z"
+    },
+    {
+      "id": "aff34bf5-af14-4d5e-a13b-31dd432c5a4e",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:33:09.847Z"
+    },
+    {
+      "id": "0daba740-56e8-40b0-afbe-9af4468ea921",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:33:09.850Z"
+    },
+    {
+      "id": "3060cbbc-2110-4b95-94fd-a9c1611b6436",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "risk": "medium",
+        "reason": "File edits require approval"
+      },
+      "createdAt": "2026-03-13T13:33:09.858Z"
+    },
+    {
+      "id": "c212c5c5-b26b-4bd4-9397-b1af0331d74e",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "approval_granted",
+      "payload": {
+        "approved": true,
+        "reason": null
+      },
+      "createdAt": "2026-03-13T13:35:19.944Z"
+    },
+    {
+      "id": "6f519ab0-07a6-4a02-9d1e-f115922410b2",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:35:21.027Z"
+    },
+    {
+      "id": "cf116d7d-cdfd-4d74-a1c8-28d81af05519",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:35:21.030Z"
+    },
+    {
+      "id": "32580338-cada-4b6f-939d-40d3fdd2d892",
+      "jobId": "b39fa448-cbfd-495d-ac5d-06c32445677f",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "risk": "medium",
+        "reason": "File edits require approval"
+      },
+      "createdAt": "2026-03-13T13:35:21.035Z"
+    },
+    {
+      "id": "fa74c108-8286-4c9c-8843-c5526deab456",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "job_created",
+      "payload": {
+        "command": "edit README",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:40:10.989Z"
+    },
+    {
+      "id": "19ce389b-1cec-47a4-a92c-a6a1211727ad",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:40:11.283Z"
+    },
+    {
+      "id": "1ab80feb-0a4f-4730-96d5-7ccabe6d3909",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:40:11.286Z"
+    },
+    {
+      "id": "820040ff-bb8c-4e76-a36c-286647c35734",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "risk": "medium",
+        "reason": "File edits require approval"
+      },
+      "createdAt": "2026-03-13T13:40:11.293Z"
+    },
+    {
+      "id": "88e65de9-4ec2-4254-a1f8-f78cfee99fe1",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "approval_granted",
+      "payload": {
+        "approved": true,
+        "reason": null
+      },
+      "createdAt": "2026-03-13T13:41:59.558Z"
+    },
+    {
+      "id": "78f528a3-d6a4-41bf-8a39-06362dfd30eb",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:41:59.908Z"
+    },
+    {
+      "id": "c293b5e5-2aec-4e2f-9652-a7a23766f53e",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: edit README",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "fs.edit_file",
+            "input": {
+              "path": "README.md",
+              "instruction": "edit README"
+            },
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:41:59.919Z"
+    },
+    {
+      "id": "c4ad6f38-ddf8-4751-b4f9-8319eb908205",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T13:41:59.934Z"
+    },
+    {
+      "id": "bddb12ee-acd4-4b6b-a2e7-f0d2a3340a01",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "input": {
+          "path": "README.md",
+          "instruction": "edit README"
+        }
+      },
+      "createdAt": "2026-03-13T13:41:59.941Z"
+    },
+    {
+      "id": "36796f28-4875-4493-a2b1-547e4668a1de",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "step_completed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "fs.edit_file",
+        "output": {
+          "path": "README.md",
+          "absolutePath": "C:\\Users\\KRIS\\ctl-agent\\README.md",
+          "bytesWritten": 513,
+          "message": "Updated README.md"
+        }
+      },
+      "createdAt": "2026-03-13T13:42:00.265Z"
+    },
+    {
+      "id": "68d77dd9-208f-4555-9ec5-64fa575cd052",
+      "jobId": "8ee52512-9568-4e91-9087-f4b96ebd189e",
+      "type": "job_completed",
+      "payload": {
+        "message": "Job completed successfully"
+      },
+      "createdAt": "2026-03-13T13:42:00.275Z"
+    },
+    {
+      "id": "3a31773f-e415-46c0-91d3-1623af233fa5",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "job_created",
+      "payload": {
+        "command": "git status",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:49:06.184Z"
+    },
+    {
+      "id": "f855ccef-ed22-4df7-a5a2-ad0457c97956",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:49:06.278Z"
+    },
+    {
+      "id": "55958276-c1a6-445c-b88c-ccf35bd7d9f9",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: git status",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "git.status",
+            "input": {},
+            "risk": "low",
+            "requiresApproval": false,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:49:06.288Z"
+    },
+    {
+      "id": "cb3ca976-9409-488f-a4c9-c7f70cb866fb",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T13:49:06.296Z"
+    },
+    {
+      "id": "86aca386-01e2-45c6-9562-4ea371f1b351",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "git.status",
+        "input": {}
+      },
+      "createdAt": "2026-03-13T13:49:06.305Z"
+    },
+    {
+      "id": "0faa3dda-4156-40b8-9f41-268af9b1e15c",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "step_failed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "git.status",
+        "output": {
+          "error": "Command failed: git status --short\nfatal: not a git repository (or any of the parent directories): .git\n",
+          "stdout": "",
+          "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+        }
+      },
+      "createdAt": "2026-03-13T13:49:06.962Z"
+    },
+    {
+      "id": "415a51cb-7491-4a83-bfb5-533ecda35a8e",
+      "jobId": "a47720ee-c8c6-4cb7-8a89-589a11587d87",
+      "type": "job_failed",
+      "payload": {
+        "error": "Command failed: git status --short\nfatal: not a git repository (or any of the parent directories): .git\n"
+      },
+      "createdAt": "2026-03-13T13:49:06.996Z"
+    },
+    {
+      "id": "70ac8f2b-212e-4253-8373-412fe9f182d5",
+      "jobId": "604fce32-e3ae-4520-a53d-a49519dab5b9",
+      "type": "job_created",
+      "payload": {
+        "command": "git diff",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:49:29.939Z"
+    },
+    {
+      "id": "e4a597a4-b9fe-4e63-b609-b8718c2ebdc0",
+      "jobId": "604fce32-e3ae-4520-a53d-a49519dab5b9",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:49:31.173Z"
+    },
+    {
+      "id": "ebaee858-a970-478b-8b7e-861fecddc774",
+      "jobId": "604fce32-e3ae-4520-a53d-a49519dab5b9",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: git diff",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "git.diff",
+            "input": {},
+            "risk": "medium",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:49:31.177Z"
+    },
+    {
+      "id": "41a53c6c-7766-4e05-b513-bd92761b11cd",
+      "jobId": "604fce32-e3ae-4520-a53d-a49519dab5b9",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "git.diff",
+        "risk": "medium",
+        "reason": "This action requires approval"
+      },
+      "createdAt": "2026-03-13T13:49:31.187Z"
+    },
+    {
+      "id": "3e9fcbc4-ed81-4bf6-b841-1925b0afe320",
+      "jobId": "cfade79d-fb1a-4cef-ade1-30e54afa86a9",
+      "type": "job_created",
+      "payload": {
+        "command": "run lint",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:49:39.270Z"
+    },
+    {
+      "id": "14ea91d2-e87f-4288-be7c-93eea8cc261b",
+      "jobId": "cfade79d-fb1a-4cef-ade1-30e54afa86a9",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:49:41.255Z"
+    },
+    {
+      "id": "2b1cc90c-f0f2-4823-8b10-cdd5f446e461",
+      "jobId": "cfade79d-fb1a-4cef-ade1-30e54afa86a9",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: run lint",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "shell.exec",
+            "input": {
+              "command": "pnpm",
+              "args": [
+                "lint"
+              ]
+            },
+            "risk": "high",
+            "requiresApproval": true,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:49:41.258Z"
+    },
+    {
+      "id": "50ca4070-d7c1-463e-80b3-537735201a30",
+      "jobId": "cfade79d-fb1a-4cef-ade1-30e54afa86a9",
+      "type": "approval_required",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "shell.exec",
+        "risk": "high",
+        "reason": "Shell execution requires explicit approval"
+      },
+      "createdAt": "2026-03-13T13:49:41.267Z"
+    },
+    {
+      "id": "aa46438a-b47d-434d-b46a-69aa2ca85f28",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "job_created",
+      "payload": {
+        "command": "git status",
+        "mode": "plan_then_execute"
+      },
+      "createdAt": "2026-03-13T13:53:02.134Z"
+    },
+    {
+      "id": "eeb3e90a-0a4d-4d5a-9380-c85e642c5673",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "planning_started",
+      "payload": {
+        "message": "Worker started planning"
+      },
+      "createdAt": "2026-03-13T13:53:02.196Z"
+    },
+    {
+      "id": "f3773a8e-655d-4dff-ac39-aafb8a06664c",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "plan_created",
+      "payload": {
+        "summary": "Plan generated for command: git status",
+        "steps": [
+          {
+            "id": "step-1",
+            "tool": "git.status",
+            "input": {},
+            "risk": "low",
+            "requiresApproval": false,
+            "status": "pending"
+          }
+        ]
+      },
+      "createdAt": "2026-03-13T13:53:02.201Z"
+    },
+    {
+      "id": "482cdb8c-0726-402d-8e54-a56de0e8c4ce",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "job_started",
+      "payload": {
+        "message": "Job execution started"
+      },
+      "createdAt": "2026-03-13T13:53:02.212Z"
+    },
+    {
+      "id": "94b98811-aced-48e3-be20-652848da0c9a",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "step_started",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "git.status",
+        "input": {}
+      },
+      "createdAt": "2026-03-13T13:53:02.217Z"
+    },
+    {
+      "id": "50b93686-6573-4d7f-8559-0feae74e120b",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "step_failed",
+      "payload": {
+        "stepId": "step-1",
+        "tool": "git.status",
+        "output": {
+          "error": "Command failed: git status --short\nfatal: not a git repository (or any of the parent directories): .git\n",
+          "stdout": "",
+          "stderr": "fatal: not a git repository (or any of the parent directories): .git\n"
+        }
+      },
+      "createdAt": "2026-03-13T13:53:02.687Z"
+    },
+    {
+      "id": "3cfe2013-3fcf-46f1-bbcc-f00359ff350a",
+      "jobId": "0919cf8c-b6ab-4702-92d0-7eef42267ae3",
+      "type": "job_failed",
+      "payload": {
+        "error": "Command failed: git status --short\nfatal: not a git repository (or any of the parent directories): .git\n"
+      },
+      "createdAt": "2026-03-13T13:53:02.700Z"
+    }
+  ]
+}

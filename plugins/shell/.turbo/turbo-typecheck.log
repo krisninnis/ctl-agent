@@ -1,0 +1,4 @@
+
+> @ctl/plugin-shell@0.1.0 typecheck C:\Users\KRIS\ctl-agent\plugins\shell
+> tsc -p tsconfig.json --noEmit
+
