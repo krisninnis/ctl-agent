@@ -8,15 +8,25 @@ export interface PlannerInput {
 }
 
 function inferRisk(tool: string): RiskLevel {
-  if (tool.includes("shell")) return "high";
+  if (
+    tool.includes("shell") ||
+    tool.includes("commit") ||
+    tool.includes("open_pr") ||
+    tool.includes("push_branch")
+  ) {
+    return "high";
+  }
+
   if (
     tool.includes("edit") ||
     tool.includes("github") ||
     tool.includes("http") ||
-    tool.includes("diff")
+    tool.includes("diff") ||
+    tool.includes("create_branch")
   ) {
     return "medium";
   }
+
   return "low";
 }
 
@@ -39,6 +49,7 @@ function makeStep(
 
 export function buildPlan(input: PlannerInput): JobPlan {
   const command = input.command.toLowerCase().trim();
+  const branchName = `ctl/${input.jobId.slice(0, 8)}`;
 
   let steps: PlannedStep[];
 
@@ -58,6 +69,49 @@ export function buildPlan(input: PlannerInput): JobPlan {
     command.includes("git branches")
   ) {
     steps = [makeStep("step-1", "git.branch_list", {})];
+  } else if (command.includes("create branch")) {
+    steps = [
+      makeStep("step-1", "git.create_branch", {
+        name: branchName,
+      }),
+    ];
+  } else if (command.includes("commit changes")) {
+    steps = [
+      makeStep("step-1", "git.commit_all", {
+        message: `CTL Agent commit for job ${input.jobId.slice(0, 8)}`,
+      }),
+    ];
+  } else if (
+    command.includes("open pr") ||
+    command.includes("open pull request")
+  ) {
+    steps = [
+      makeStep("step-1", "git.push_branch", {
+        branch: branchName,
+      }),
+      makeStep("step-2", "github.open_pr", {
+        title: `CTL Agent PR for ${input.jobId.slice(0, 8)}`,
+        body: `Automated PR generated for command: ${input.command}`,
+        branch: branchName,
+      }),
+    ];
+  } else if (command.includes("prepare pr")) {
+    steps = [
+      makeStep("step-1", "git.create_branch", {
+        name: branchName,
+      }),
+      makeStep("step-2", "git.commit_all", {
+        message: `CTL Agent commit for job ${input.jobId.slice(0, 8)}`,
+      }),
+      makeStep("step-3", "git.push_branch", {
+        branch: branchName,
+      }),
+      makeStep("step-4", "github.open_pr", {
+        title: `CTL Agent PR for ${input.jobId.slice(0, 8)}`,
+        body: `Automated PR generated for command: ${input.command}`,
+        branch: branchName,
+      }),
+    ];
   } else if (command.includes("run tests")) {
     steps = [
       makeStep("step-1", "shell.exec", {
@@ -70,16 +124,6 @@ export function buildPlan(input: PlannerInput): JobPlan {
       makeStep("step-1", "shell.exec", {
         command: "pnpm",
         args: ["lint"],
-      }),
-    ];
-  } else if (
-    command.includes("github") ||
-    command.includes("pull request") ||
-    command.includes("pr")
-  ) {
-    steps = [
-      makeStep("step-1", "stub.analyze", {
-        instruction: "GitHub PR flow not implemented yet",
       }),
     ];
   } else if (

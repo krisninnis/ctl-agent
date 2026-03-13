@@ -1,5 +1,10 @@
 #!/usr/bin/env node
-import "dotenv/config";
+import dotenv from "dotenv";
+import path from "node:path";
+
+dotenv.config({
+  path: path.resolve(process.cwd(), "../../.env"),
+});
 
 const API_BASE_URL = process.env.CTL_API_URL || "http://localhost:3001";
 
